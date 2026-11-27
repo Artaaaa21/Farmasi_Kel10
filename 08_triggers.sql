@@ -4,8 +4,9 @@
 -- Database    : db_farmasi_pplg2_kel10
 -- Kelompok    : 10 (Riyandi, Owen, Ghani)
 -- Prasyarat   : 01_ddl_init.sql dan 02_dml_data.sql sudah dijalankan.
---               Jalankan bagian G pada 07_stored_procedure.sql terlebih
---               dahulu agar data kembali ke kondisi awal.
+--               Jalankan juga bagian G (PEMBERSIHAN DATA UJI) pada
+--               07_stored_procedure.sql agar stok ob1 kembali 100
+--               dan transaksi tran6 dihapus.
 -- Isi         : A. Trigger stok otomatis
 --               B. Trigger audit log tb_obat
 --               C. Uji trigger & screenshot
